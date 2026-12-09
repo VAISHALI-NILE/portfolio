@@ -1,714 +1,568 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vaishali Nile — Frontend &amp; Mobile Engineer (React, Next.js, React Native)</title>
     <meta
       name="description"
-      content="Vaishali Nile - Frontend Engineer | Portfolio showcasing web development projects"
+      content="Vaishali Nile is a frontend and mobile engineer in Pune, India, building web, mobile and AI-assisted products with React.js, Next.js and React Native at Meta For Data Technologies."
     />
-    <title>Vaishali Nile | Frontend Engineer</title>
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
+    <meta name="author" content="Vaishali Nile" />
+    <meta name="theme-color" content="#ffd9ea" />
+    <meta name="color-scheme" content="light" />
+    <link rel="canonical" href="https://vaishali-nile.github.io/portfolio/" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Vaishali Nile" />
+    <meta property="og:title" content="Vaishali Nile — Frontend &amp; Mobile Engineer" />
+    <meta
+      property="og:description"
+      content="I build digital products that make complex things feel simple. React.js, Next.js, React Native and product engineering."
+    />
+    <meta property="og:url" content="https://vaishali-nile.github.io/portfolio/" />
+    <meta property="og:image" content="https://vaishali-nile.github.io/portfolio/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Vaishali Nile — Frontend and Mobile Engineer" />
+    <meta property="og:locale" content="en_IN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Vaishali Nile — Frontend &amp; Mobile Engineer" />
+    <meta name="twitter:description" content="I build digital products that make complex things feel simple." />
+    <meta name="twitter:image" content="https://vaishali-nile.github.io/portfolio/og-image.jpg" />
+
+    <link rel="icon" href="./favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Vaishali Nile",
+        "jobTitle": "Frontend Developer",
+        "url": "https://vaishali-nile.github.io/portfolio/",
+        "image": "https://vaishali-nile.github.io/portfolio/og-image.jpg",
+        "worksFor": { "@type": "Organization", "name": "Meta For Data Technologies" },
+        "address": { "@type": "PostalAddress", "addressLocality": "Pune", "addressCountry": "IN" },
+        "knowsAbout": ["React.js", "Next.js", "React Native", "Expo", "TypeScript", "Node.js", "Playwright"],
+        "sameAs": ["https://www.linkedin.com/in/vaishali-nile/", "https://github.com/VAISHALI-NILE"]
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-CUQP96Zs.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CxMpBTJD.css">
   </head>
   <body>
-    <div class="scroll-wrapper">
-      <!-- Header -->
-      <header class="header">
-        <div class="logo">
-          <a
-            class="resume-link"
-            href="./resume/VAISHALI-NILE.pdf"
-            target="_blank"
-            >Resume</a
-          >
-        </div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-        <div class="socials">
-          <a
-            href="https://www.linkedin.com/in/vaishali-nile/"
-            target="_blank"
-            aria-label="LinkedIn"
-          >
-            <img class="icons" src="img/linkedin.png" alt="LinkedIn" />
-          </a>
-          <a
-            href="https://github.com/VAISHALI-NILE"
-            target="_blank"
-            aria-label="GitHub"
-          >
-            <img class="icons" src="img/git.png" alt="GitHub" />
-          </a>
-          <a
-            href="https://www.instagram.com/vai_sh_1513/"
-            target="_blank"
-            aria-label="Instagram"
-          >
-            <img class="icons" src="img/insta.png" alt="Instagram" />
-          </a>
-          <a
-            href="https://leetcode.com/vaish_1513/"
-            target="_blank"
-            aria-label="LeetCode"
-          >
-            <img class="icons" src="img/leetcode.png" alt="LeetCode" />
-          </a>
-        </div>
-      </header>
+    <!-- ============ Header ============ -->
+    <header class="site-header" data-header>
+      <div class="site-header__bar">
+        <a class="logo" href="#top" aria-label="Vaishali Nile — back to top">
+          <span class="logo__mark" aria-hidden="true">vn</span>
+          <span class="logo__name">Vaishali Nile</span>
+        </a>
 
-      <!-- Intro -->
-      <section class="intro" id="home">
-        <img
-          class="smile-img"
-          src="https://assets-global.website-files.com/64a24a477b774d01d169b819/64a2c39cad4813cad08c1afe_103.svg"
-          alt=""
-        />
-        <img
-          class="arrow"
-          src="https://assets-global.website-files.com/64a24a477b774d01d169b819/64a2c39c985e1e3d89801174_71.svg"
-          alt=""
-        />
-        <div class="first">
-          <img
-            class="msg-img"
-            src="https://assets-global.website-files.com/64a24a477b774d01d169b819/64a2c8e6bfcebde9108de16e_13.svg"
-            alt=""
-          />
-          <h2 class="reveal reveal-up">
-            Hi, I'm <span class="name">Vaishali Nile</span>
-          </h2>
-          <br />
-          <div class="intro-cont reveal reveal-up" style="--delay: 0.1s">
-            A Website Developer
-          </div>
-          <div class="intro-cont reveal reveal-up" style="--delay: 0.15s">
-            transforming
-          </div>
-          <br />
-          <div class="intro-cont reveal reveal-up" style="--delay: 0.2s">
-            problems
-          </div>
-          <div class="intro-cont reveal reveal-up" style="--delay: 0.25s">
-            into
-          </div>
-          <div class="fun intro-cont reveal reveal-up" style="--delay: 0.3s">
-            fun
-          </div>
-          <div class="intro-cont reveal reveal-up" style="--delay: 0.35s">
-            and
-          </div>
-          <div class="apr intro-cont reveal reveal-up" style="--delay: 0.4s">
-            approachable
-          </div>
-          <br />
-          <div class="intro-cont reveal reveal-up" style="--delay: 0.45s">
-            solutions for all.
-          </div>
-        </div>
-        <div class="second reveal reveal-up" style="--delay: 0.6s">
-          <div class="study">Currently working as Frontend Engineer!</div>
-        </div>
-      </section>
+        <nav class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="#work" data-nav-link>Work</a></li>
+            <li><a href="#experience" data-nav-link>Experience</a></li>
+            <li><a href="#about" data-nav-link>About</a></li>
+            <li><a href="#contact" data-nav-link>Contact</a></li>
+          </ul>
+        </nav>
 
-      <!-- Projects Section -->
-      <section id="projects">
-        <!-- <div class="section-header reveal reveal-up">
-          <div class="red-dot"></div>
-          <h2 class="section-title">Featured Projects</h2>
-        </div> -->
+        <a class="btn btn--coral btn--sm site-header__cta" href="resume/Vaishali-Nile-Resume.pdf" download>Resume ↓</a>
 
-        <!-- Project 1: One O Eight -->
-        <div class="projects">
-          <div class="pr layout-right reveal reveal-right">
-            <div class="info">
-              <div class="title-top">
-                <div class="red-dot"></div>
-                No .
-                <div class="number">1</div>
-              </div>
-              <div class="title"><h1>One O Eight Lifestyle Cafe</h1></div>
-              <div class="tech">
-                <ul>
-                  <li>Next.js</li>
-                  <li>UI/UX Design</li>
-                  <li>Responsive Design</li>
-                </ul>
-              </div>
-              <div class="discription">
-                <p>
-                  A premium lifestyle cafe website for One O Eight in Koregaon
-                  Park, Pune. Features elegant design with reservation system,
-                  menu showcase, and wellness section for an immersive dining
-                  experience.
-                </p>
-                <br />
-                <a
-                  class="pr-link"
-                  href="https://one-o-eight-lifestyle-cafe.vercel.app/"
-                  target="_blank"
-                  >View Project</a
-                >
-              </div>
-            </div>
-            <div class="pr-img-div">
-              <img
-                class="pr-img"
-                src="./img/pr-10-img.png"
-                alt="One O Eight Lifestyle Cafe"
-              />
-            </div>
-          </div>
-        </div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+          <span class="menu-toggle__label">Menu</span>
+          <span class="menu-toggle__icon" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </header>
 
-        <!-- Project 2: 129 Whiskk -->
-        <div class="projects">
-          <div class="pr layout-left reveal reveal-left">
-            <div class="pr-img-div">
-              <img
-                class="pr-img"
-                src="./img/pr-9-img.png"
-                alt="129 Whiskk Avenue"
-              />
-            </div>
-            <div class="info">
-              <div class="title-top">
-                <div class="red-dot"></div>
-                No .
-                <div class="number">2</div>
-              </div>
-              <div class="title"><h1>129 Whiskk Avenue</h1></div>
-              <div class="tech">
-                <ul>
-                  <li>React</li>
-                  <li>Animation</li>
-                  <li>Web Design</li>
-                </ul>
-              </div>
-              <div class="discription">
-                <p>
-                  A luxury cafe experience website featuring crafted coffee and
-                  artisanal desserts. Built with interactive animations,
-                  floating elements, and a modern design for 129 Whiskk Avenue.
-                </p>
-                <br />
-                <a
-                  class="pr-link"
-                  href="https://whiskk-avenue.vercel.app/"
-                  target="_blank"
-                  >View Project</a
-                >
-              </div>
-            </div>
-          </div>
+    <div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+      <nav aria-label="Mobile">
+        <ul class="mobile-menu__list">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="mobile-menu__foot">
+          <a class="btn btn--ink" href="resume/Vaishali-Nile-Resume.pdf" download>Download resume ↓</a>
+          <a href="https://www.linkedin.com/in/vaishali-nile/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/VAISHALI-NILE" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
-
-        <!-- Project 3: Learning Pod -->
-        <div class="projects">
-          <div class="pr layout-right reveal reveal-right">
-            <div class="info">
-              <div class="title-top">
-                <div class="red-dot"></div>
-                No .
-                <div class="number">3</div>
-              </div>
-              <div class="title"><h1>Learning Pod</h1></div>
-              <div class="tech">
-                <ul>
-                  <li>Collaborative Learning Platform</li>
-                  <li>Website Design</li>
-                  <li>Development</li>
-                </ul>
-              </div>
-              <div class="discription">
-                <p>
-                  Learning Pod is a collaborative learning platform that
-                  connects students and educators for interactive and engaging
-                  learning experiences.
-                </p>
-                <br />
-                <a
-                  class="pr-link"
-                  href="https://github.com/influcoder/HK10"
-                  target="_blank"
-                  >View Code</a
-                >
-              </div>
-            </div>
-            <div class="pr-img-div">
-              <img class="pr-img" src="./img/pr-5-img.png" alt="Learning Pod" />
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 4: Little Paws -->
-        <div class="projects">
-          <div class="pr layout-left reveal reveal-left">
-            <div class="pr-img-div">
-              <img
-                class="pr-img"
-                src="./img/Screenshot (1679).png"
-                alt="Little Paws"
-              />
-            </div>
-            <div class="info">
-              <div class="title-top">
-                <div class="red-dot"></div>
-                No .
-                <div class="number">4</div>
-              </div>
-              <div class="title"><h1>Little Paws</h1></div>
-              <div class="tech">
-                <ul>
-                  <li>E-commerce</li>
-                  <li>Website Design</li>
-                  <li>Development</li>
-                </ul>
-              </div>
-              <div class="discription">
-                <p>
-                  Built a responsive e-commerce platform using the MERN stack
-                  with features like user authentication, product search, and a
-                  secure checkout system.
-                </p>
-                <br />
-                <a
-                  class="pr-link"
-                  href="https://pet-shop-nine-tau.vercel.app/"
-                  target="_blank"
-                  >View Project</a
-                >
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 5: ChargeMate -->
-        <div class="projects">
-          <div class="pr layout-right reveal reveal-right">
-            <div class="info">
-              <div class="title-top">
-                <div class="red-dot"></div>
-                No .
-                <div class="number">5</div>
-              </div>
-              <div class="title"><h1>ChargeMate</h1></div>
-              <div class="tech">
-                <ul>
-                  <li>E-commerce</li>
-                  <li>Website Design</li>
-                  <li>Development</li>
-                </ul>
-              </div>
-              <div class="discription">
-                <p>
-                  ChargeMate is a web application designed to assist electric
-                  vehicle (EV) owners in locating nearby charging stations.
-                </p>
-                <br />
-                <a
-                  class="pr-link"
-                  href="https://charge-mate-frontend.vercel.app/"
-                  target="_blank"
-                  >View Project</a
-                >
-              </div>
-            </div>
-            <div class="pr-img-div">
-              <img class="pr-img" src="./img/pr-2-img.png" alt="ChargeMate" />
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 6: Resource Explorer -->
-        <div class="projects">
-          <div class="pr layout-left reveal reveal-left">
-            <div class="pr-img-div">
-              <img
-                class="pr-img"
-                src="./img/pr-8-img.png"
-                alt="Resource Explorer"
-              />
-            </div>
-            <div class="info">
-              <div class="title-top">
-                <div class="red-dot"></div>
-                No .
-                <div class="number">6</div>
-              </div>
-              <div class="title"><h1>Resource Explorer</h1></div>
-              <div class="tech">
-                <ul>
-                  <li>Search Engine</li>
-                  <li>Web Development</li>
-                  <li>API Integration</li>
-                </ul>
-              </div>
-              <div class="discription">
-                <p>
-                  Resource Explorer is an advanced search platform that allows
-                  users to find a wide range of resources including videos,
-                  articles, blogs, and research papers, all in one place.
-                </p>
-                <br />
-                <a
-                  class="pr-link"
-                  href="https://poc-frontend-gilt.vercel.app/"
-                  target="_blank"
-                  >View Project</a
-                >
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 7: Serene Beauty -->
-        <div class="projects">
-          <div class="pr layout-right reveal reveal-right">
-            <div class="info">
-              <div class="title-top">
-                <div class="red-dot"></div>
-                No .
-                <div class="number">7</div>
-              </div>
-              <div class="title"><h1>Serene Beauty</h1></div>
-              <div class="tech">
-                <ul>
-                  <li>E-commerce</li>
-                  <li>Website Design</li>
-                  <li>Development</li>
-                </ul>
-              </div>
-              <div class="discription">
-                <p>
-                  Serene Beauty's website is designed to elevate the salon's
-                  online presence and provide clients with a seamless and
-                  engaging experience.
-                </p>
-                <br />
-                <a
-                  class="pr-link"
-                  href="https://github.com/VAISHALI-NILE/SereneBeauty"
-                  target="_blank"
-                  >View Code</a
-                >
-              </div>
-            </div>
-            <div class="pr-img-div">
-              <img
-                class="pr-img"
-                src="./img/pr-1-img.png"
-                alt="Serene Beauty"
-              />
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 8: JAADU -->
-        <div class="projects">
-          <div class="pr layout-left reveal reveal-left">
-            <div class="pr-img-div">
-              <img class="pr-img" src="./img/pr-4-img.png" alt="JAADU" />
-            </div>
-            <div class="info">
-              <div class="title-top">
-                <div class="red-dot"></div>
-                No .
-                <div class="number">8</div>
-              </div>
-              <div class="title"><h1>JAADU</h1></div>
-              <div class="tech">
-                <ul>
-                  <li>Android Application</li>
-                  <li>Android Studio</li>
-                </ul>
-              </div>
-              <div class="discription">
-                <p>
-                  Developed a Voice assistance application for Android JAADU.
-                  The Application offers user to automate their day-to-day tasks
-                  by controlling their android devices with voice commands.
-                </p>
-                <br />
-                <a
-                  class="pr-link"
-                  href="https://github.com/VAISHALI-NILE/Jaadu"
-                  target="_blank"
-                  >View Code</a
-                >
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 9: To Do -->
-        <div class="projects">
-          <div class="pr layout-right reveal reveal-right">
-            <div class="info">
-              <div class="title-top">
-                <div class="red-dot"></div>
-                No .
-                <div class="number">9</div>
-              </div>
-              <div class="title"><h1>To Do</h1></div>
-              <div class="tech">
-                <ul>
-                  <li>Simple</li>
-                  <li>To-Do</li>
-                  <li>Development</li>
-                </ul>
-              </div>
-              <div class="discription">
-                <p>A Simple To Do List App Developed for fun.</p>
-                <br />
-                <a
-                  class="pr-link"
-                  href="https://to-do-six-beige-69.vercel.app/"
-                  target="_blank"
-                  >View Project</a
-                >
-              </div>
-            </div>
-            <div class="pr-img-div">
-              <img class="pr-img" src="./img/pr-7-img.png" alt="To Do App" />
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 10: Calculator -->
-        <div class="projects">
-          <div class="pr layout-left reveal reveal-left">
-            <div class="pr-img-div">
-              <img
-                class="pr-img"
-                src="./img/Screenshot (1697).png"
-                alt="Calculator"
-              />
-            </div>
-            <div class="info">
-              <div class="title-top">
-                <div class="red-dot"></div>
-                No .
-                <div class="number">10</div>
-              </div>
-              <div class="title"><h1>Calculator</h1></div>
-              <div class="tech">
-                <ul>
-                  <li>Simple</li>
-                  <li>HTML CSS & JS</li>
-                  <li>UI</li>
-                </ul>
-              </div>
-              <div class="discription">
-                <p>
-                  A Simple Calculator developed using html css and javascript.
-                </p>
-                <br />
-                <a
-                  class="pr-link"
-                  href="https://vaishali-nile.github.io/calculator/"
-                  target="_blank"
-                  >View Project</a
-                >
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 11: Tic-Tac-Toe -->
-        <div class="projects">
-          <div class="pr layout-right reveal reveal-right">
-            <div class="info">
-              <div class="title-top">
-                <div class="red-dot"></div>
-                No .
-                <div class="number">11</div>
-              </div>
-              <div class="title"><h1>Tic-Tac-Toe</h1></div>
-              <div class="tech">
-                <ul>
-                  <li>Simple</li>
-                  <li>Game</li>
-                  <li>Development</li>
-                </ul>
-              </div>
-              <div class="discription">
-                <p>A Simple Tic-Tac-Toe Game Developed for fun.</p>
-                <br />
-                <a
-                  class="pr-link"
-                  href="https://tic-tac-toe-nine-iota-98.vercel.app/"
-                  target="_blank"
-                  >View Project</a
-                >
-              </div>
-            </div>
-            <div class="pr-img-div">
-              <img class="pr-img" src="./img/pr-6-img.png" alt="Tic-Tac-Toe" />
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 12: Weather API -->
-        <div class="projects">
-          <div class="pr layout-left reveal reveal-left">
-            <div class="pr-img-div">
-              <img class="pr-img" src="./img/pr-3-img.png" alt="Weather API" />
-            </div>
-            <div class="info">
-              <div class="title-top">
-                <div class="red-dot"></div>
-                No .
-                <div class="number">12</div>
-              </div>
-              <div class="title"><h1>Weather API</h1></div>
-              <div class="tech">
-                <ul>
-                  <li>Weather API</li>
-                  <li>Website Design</li>
-                </ul>
-              </div>
-              <div class="discription">
-                <p>
-                  Integrated a Weather API into a web application to provide
-                  real-time weather data based on user-provided locations.
-                </p>
-                <br />
-                <a
-                  class="pr-link"
-                  href="https://vaishali-nile.github.io/weather-api/"
-                  target="_blank"
-                  >View Project</a
-                >
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section class="skills-section" id="skills">
-        <div class="section-header reveal reveal-up">
-          <div class="red-dot"></div>
-          <h2 class="section-title">Skills & Technologies</h2>
-        </div>
-        <div class="skills-grid">
-          <div class="skill-item reveal reveal-up" style="--delay: 0.05s">
-            <i class="devicon-react-original skill-icon"></i>
-            <span class="skill-name">React</span>
-          </div>
-          <div class="skill-item reveal reveal-up" style="--delay: 0.1s">
-            <i class="devicon-react-original skill-icon"></i>
-            <span class="skill-name">React Native</span>
-          </div>
-          <div class="skill-item reveal reveal-up" style="--delay: 0.15s">
-            <i class="devicon-nextjs-plain skill-icon"></i>
-            <span class="skill-name">Next.js</span>
-          </div>
-          <div class="skill-item reveal reveal-up" style="--delay: 0.2s">
-            <i class="devicon-javascript-plain skill-icon"></i>
-            <span class="skill-name">JavaScript</span>
-          </div>
-          <div class="skill-item reveal reveal-up" style="--delay: 0.25s">
-            <i class="devicon-typescript-plain skill-icon"></i>
-            <span class="skill-name">TypeScript</span>
-          </div>
-          <div class="skill-item reveal reveal-up" style="--delay: 0.3s">
-            <i class="devicon-html5-plain skill-icon"></i>
-            <span class="skill-name">HTML5</span>
-          </div>
-          <div class="skill-item reveal reveal-up" style="--delay: 0.35s">
-            <i class="devicon-css3-plain skill-icon"></i>
-            <span class="skill-name">CSS3</span>
-          </div>
-          <div class="skill-item reveal reveal-up" style="--delay: 0.4s">
-            <i class="devicon-nodejs-plain skill-icon"></i>
-            <span class="skill-name">Node.js</span>
-          </div>
-          <div class="skill-item reveal reveal-up" style="--delay: 0.45s">
-            <i class="devicon-express-original skill-icon"></i>
-            <span class="skill-name">Express.js</span>
-          </div>
-          <div class="skill-item reveal reveal-up" style="--delay: 0.5s">
-            <i class="devicon-mongodb-plain skill-icon"></i>
-            <span class="skill-name">MongoDB</span>
-          </div>
-          <div class="skill-item reveal reveal-up" style="--delay: 0.55s">
-            <i class="devicon-tailwindcss-original skill-icon"></i>
-            <span class="skill-name">Tailwind CSS</span>
-          </div>
-          <div class="skill-item reveal reveal-up" style="--delay: 0.65s">
-            <i class="devicon-redux-original skill-icon"></i>
-            <span class="skill-name">Redux</span>
-          </div>
-          <div class="skill-item reveal reveal-up" style="--delay: 0.7s">
-            <i class="devicon-git-plain skill-icon"></i>
-            <span class="skill-name">Git & GitHub</span>
-          </div>
-          <div class="skill-item reveal reveal-up" style="--delay: 0.75s">
-            <svg class="skill-icon-svg" viewBox="0 0 24 24" fill="black" xmlns="http://www.w3.org/2000/svg"><path d="M7 7H9V9H7V7ZM11 7H13V9H11V7ZM15 7H17V9H15V7ZM7 11H9V13H7V11ZM11 11H13V13H11V11ZM15 11H17V13H15V11ZM7 15H9V17H7V15ZM11 15H13V17H11V15ZM15 15H17V17H15V15ZM3 3H21V21H3V3ZM5 5V19H19V5H5Z"/></svg>
-            <span class="skill-name">REST APIs</span>
-          </div>
-          <div class="skill-item reveal reveal-up" style="--delay: 0.8s">
-            <svg class="skill-icon-svg" viewBox="0 0 24 24" fill="black" xmlns="http://www.w3.org/2000/svg"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
-            <span class="skill-name">SEO</span>
-          </div>
-          <div class="skill-item reveal reveal-up" style="--delay: 0.85s">
-            <svg class="skill-icon-svg" viewBox="0 0 24 24" fill="black" xmlns="http://www.w3.org/2000/svg"><path d="M4 6h18V4H2v13H0v3h14v-3H4V6zm20 2h-8v12h8V8zm-2 9h-4v-7h4v7z"/></svg>
-            <span class="skill-name">Responsive Design</span>
-          </div>
-          <div class="skill-item reveal reveal-up" style="--delay: 0.9s">
-            <i class="devicon-figma-plain skill-icon"></i>
-            <span class="skill-name">Figma</span>
-          </div>
-          <div class="skill-item reveal reveal-up" style="--delay: 0.95s">
-            <i class="devicon-firebase-plain skill-icon"></i>
-            <span class="skill-name">Firebase</span>
-          </div>
-        </div>
-      </section>
-
-      <hr />
-
-      <!-- Footer -->
-      <footer class="footer" id="contact">
-        <img
-          class="my-img reveal reveal-up"
-          src="./img/myimg.jpg"
-          alt="Vaishali Nile"
-        />
-        <div class="contact reveal reveal-up" style="--delay: 0.2s">
-          <h2>Let's Connect</h2>
-          <img
-            class="arrow-img"
-            src="https://assets-global.website-files.com/64a24a477b774d01d169b819/64a2c39c985e1e3d89801174_71.svg"
-            alt=""
-          />
-          <br />
-          <div class="conn">
-            <img
-              class="conn-img"
-              src="https://assets-global.website-files.com/64a24a477b774d01d169b819/64a2c39d92e236b2edfb00a2_email.svg"
-              alt="Email"
-            /><a href="mailto:vaishalinile896@gmail.com"
-              >vaishalinile896@gmail.com</a
-            >
-          </div>
-          <div class="conn">
-            <img
-              class="conn-img"
-              src="https://assets-global.website-files.com/64a24a477b774d01d169b819/64a2c39d2e996a97aed8574d_linkedin.svg"
-              alt="LinkedIn"
-            /><a
-              href="https://www.linkedin.com/in/vaishali-nile/"
-              target="_blank"
-              >Vaishali-Nile</a
-            >
-          </div>
-        </div>
-      </footer>
+      </nav>
     </div>
 
-    <!-- Back to Top -->
-    <button class="back-to-top" aria-label="Back to top">&uarr;</button>
+    <main id="main">
+      <!-- ============ Hero ============ -->
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="wrap hero__grid">
+          <div class="hero__copy">
+            <p class="hero__status" data-reveal>
+              <span class="status-dot" aria-hidden="true"></span>
+              Frontend &amp; Mobile Engineer at Meta For Data · Pune, India
+            </p>
 
-    <script src="script.js"></script>
+            <h1 class="hero__title" id="hero-title" data-reveal>
+              I build digital products that make complex things feel <mark>simple.</mark>
+            </h1>
+
+            <p class="hero__lede" data-reveal>
+              I'm <strong>Vaishali Nile</strong> — a frontend and mobile engineer building thoughtful web, mobile and
+              AI&#8209;assisted products.
+            </p>
+
+            <div class="hero__actions" data-reveal>
+              <a class="btn btn--sun" href="#work">Explore My Work <span aria-hidden="true">→</span></a>
+              <a class="btn" href="resume/Vaishali-Nile-Resume.pdf" download>Download Resume <span aria-hidden="true">↓</span></a>
+            </div>
+
+            <ul class="hero__social" aria-label="Profiles" data-reveal>
+              <li><a href="https://github.com/VAISHALI-NILE" target="_blank" rel="noopener">GitHub ↗</a></li>
+              <li><a href="https://www.linkedin.com/in/vaishali-nile/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+              <li><a href="mailto:vaishalinile896@gmail.com">vaishalinile896@gmail.com</a></li>
+            </ul>
+          </div>
+
+          <figure class="hero__art" data-reveal>
+            <!--
+              Interactive "building blocks" artwork (src/js/blocks.js).
+              To use a rendered artwork instead, set data-hero-media="hero/art.webp".
+            -->
+            <div class="blocks" data-blocks aria-hidden="true"></div>
+            <figcaption class="hero__art-caption">
+              <button class="remix" type="button" data-remix>
+                <span aria-hidden="true">✦</span> Remix the blocks
+              </button>
+              <span>Small parts, one product.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ============ Marquee ============ -->
+      <div class="marquee" aria-label="Core technologies">
+        <div class="marquee__track" data-marquee>
+          <ul>
+            <li>React.js</li><li>Next.js</li><li>React Native</li><li>Expo</li><li>TypeScript</li>
+            <li>Node.js</li><li>Playwright</li><li>Tailwind CSS</li><li>PostgreSQL</li><li>GraphQL</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ============ Work ============ -->
+      <section class="section work" id="work" aria-labelledby="work-title">
+        <div class="wrap">
+          <header class="section-head" data-reveal>
+            <p class="kicker">Selected work</p>
+            <h2 class="section-title" id="work-title">Things I've built &amp; shipped</h2>
+            <p class="section-lede">Tap a card for the full story.</p>
+          </header>
+
+          <ul class="cards">
+            <!-- Cetasika -->
+            <li class="card card--mint card--wide" data-reveal>
+              <div class="card__text">
+                <p class="card__cat">Mobile app · iOS &amp; Android</p>
+                <h3 class="card__title">Cetasika</h3>
+                <p class="card__pitch">A cross-platform healthcare app I build and ship to the Play Store and App Store.</p>
+                <ul class="chips" aria-label="Tech">
+                  <li>React Native</li><li>Expo</li><li>TypeScript</li>
+                </ul>
+                <button class="card__open" type="button" data-open="dlg-cetasika" aria-haspopup="dialog">Read case study <span aria-hidden="true">+</span></button>
+              </div>
+              <div class="card__media card__media--phones" aria-hidden="true">
+                <span class="phone phone--a"><span></span><span></span><span></span></span>
+                <span class="phone phone--b"><span></span><span></span><span></span></span>
+                <span class="badge badge--live">Live on both stores</span>
+              </div>
+            </li>
+
+            <!-- TapTest -->
+            <li class="card card--cobalt card--wide card--flip" data-reveal>
+              <div class="card__text">
+                <p class="card__cat">AI-assisted QA platform</p>
+                <h3 class="card__title">TapTest</h3>
+                <p class="card__pitch">Analyses a repo, generates tests, runs them with Playwright and files the bugs.</p>
+                <ul class="chips" aria-label="Tech">
+                  <li>React</li><li>TypeScript</li><li>Node.js</li><li>Playwright</li>
+                </ul>
+                <button class="card__open" type="button" data-open="dlg-taptest" aria-haspopup="dialog">Read case study <span aria-hidden="true">+</span></button>
+              </div>
+              <div class="card__media card__media--flow" aria-hidden="true">
+                <ol class="flow">
+                  <li>Analyse repo</li><li>Generate tests</li><li>Run Playwright</li>
+                  <li>Capture evidence</li><li>Report bugs</li><li>Sync to tracker</li>
+                </ol>
+                <span class="badge badge--sun">In active development</span>
+              </div>
+            </li>
+
+            <!-- Learning Pod -->
+            <li class="card card--sun" data-reveal>
+              <div class="card__shot">
+                <img src="./assets/learning-pod-900-BBpN97C2.webp" width="900" height="506" loading="lazy" decoding="async" alt="Learning Pod dashboard with the user's study pods and an Explore Pods section." />
+              </div>
+              <div class="card__text">
+                <p class="card__cat">Collaborative learning web app</p>
+                <h3 class="card__title">Learning Pod</h3>
+                <p class="card__pitch">Study groups with real-time chat, tasks and AI-sorted resources.</p>
+                <button class="card__open" type="button" data-open="dlg-pod" aria-haspopup="dialog">Read case study <span aria-hidden="true">+</span></button>
+              </div>
+            </li>
+
+            <!-- ChargeMate -->
+            <li class="card card--coral" data-reveal>
+              <div class="card__shot">
+                <img src="./assets/chargemate-900-CD-U06Lq.webp" width="900" height="534" loading="lazy" decoding="async" alt="ChargeMate's How to Charge at Station page with ten numbered steps." />
+              </div>
+              <div class="card__text">
+                <p class="card__cat">Web application</p>
+                <h3 class="card__title">ChargeMate</h3>
+                <p class="card__pitch">Helps EV owners find chargers — and station owners list theirs.</p>
+                <button class="card__open" type="button" data-open="dlg-chargemate" aria-haspopup="dialog">Read case study <span aria-hidden="true">+</span></button>
+              </div>
+            </li>
+
+            <!-- JAADU -->
+            <li class="card card--lilac" data-reveal>
+              <div class="card__shot card__shot--dark">
+                <img src="./assets/jaadu-900-DDz631Oh.webp" width="900" height="474" loading="lazy" decoding="async" alt="Two JAADU screens: the voice assistant's listening screen and a space-themed welcome screen." />
+              </div>
+              <div class="card__text">
+                <p class="card__cat">Android application</p>
+                <h3 class="card__title">JAADU</h3>
+                <p class="card__pitch">A voice assistant that turns spoken commands into actions on the phone.</p>
+                <button class="card__open" type="button" data-open="dlg-jaadu" aria-haspopup="dialog">Read case study <span aria-hidden="true">+</span></button>
+              </div>
+            </li>
+          </ul>
+
+          <!-- More work -->
+          <div class="more" data-reveal>
+            <div class="more__head">
+              <h3 class="more__title">More work</h3>
+              <div class="more__nav">
+                <button type="button" class="round-btn" data-scroll="-1" aria-label="Previous projects">←</button>
+                <button type="button" class="round-btn" data-scroll="1" aria-label="Next projects">→</button>
+              </div>
+            </div>
+            <ul class="more__row" data-scroller tabindex="0" aria-label="More projects (scrolls sideways)">
+              <li>
+                <a class="mini" href="https://one-o-eight-lifestyle-cafe.vercel.app/" target="_blank" rel="noopener">
+                  <img src="./assets/one-o-eight-900-DRQT3myR.webp" width="900" height="519" loading="lazy" decoding="async" alt="One O Eight Lifestyle Cafe homepage." />
+                  <span class="mini__name">One O Eight Lifestyle Cafe <span aria-hidden="true">↗</span></span>
+                  <span class="mini__meta">Next.js · TypeScript · Tailwind · Framer Motion · 2026</span>
+                </a>
+              </li>
+              <li>
+                <a class="mini" href="https://whiskk-avenue.vercel.app/" target="_blank" rel="noopener">
+                  <img src="./assets/whiskk-avenue-900-DLrBY3CA.webp" width="900" height="520" loading="lazy" decoding="async" alt="129 Whiskk Avenue homepage with a coffee cup and floating desserts." />
+                  <span class="mini__name">129 Whiskk Avenue <span aria-hidden="true">↗</span></span>
+                  <span class="mini__meta">Next.js · TypeScript · shadcn/ui · Framer Motion · 2026</span>
+                </a>
+              </li>
+              <li>
+                <a class="mini" href="https://poc-frontend-gilt.vercel.app/" target="_blank" rel="noopener">
+                  <img src="./assets/resource-explorer-900-B_HNxABn.webp" width="900" height="506" loading="lazy" decoding="async" alt="Resource Explorer search results grouped into videos, articles, papers and blogs." />
+                  <span class="mini__name">Resource Explorer <span aria-hidden="true">↗</span></span>
+                  <span class="mini__meta">React · Express · YouTube Data API · Cheerio · 2024</span>
+                </a>
+              </li>
+              <li>
+                <a class="mini" href="https://pet-shop-nine-tau.vercel.app/" target="_blank" rel="noopener">
+                  <img src="./assets/little-paws-900-CLr4i77-.webp" width="900" height="476" loading="lazy" decoding="async" alt="Little Paws pet shop homepage." />
+                  <span class="mini__name">Little Paws <span aria-hidden="true">↗</span></span>
+                  <span class="mini__meta">MERN e-commerce · JWT auth · cart &amp; orders · 2024</span>
+                </a>
+              </li>
+              <li>
+                <a class="mini" href="https://github.com/VAISHALI-NILE/SereneBeauty" target="_blank" rel="noopener">
+                  <img src="./assets/serene-beauty-900-Cu5tztfv.webp" width="900" height="518" loading="lazy" decoding="async" alt="Serene Beauty salon homepage." />
+                  <span class="mini__name">Serene Beauty <span aria-hidden="true">↗</span></span>
+                  <span class="mini__meta">PHP · MySQL · time-slot booking · admin · 2023</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="sketches" data-reveal>
+            <span class="sketches__label">Early experiments:</span>
+            <a href="https://vaishali-nile.github.io/weather-api/" target="_blank" rel="noopener">Weather ↗</a>
+            <a href="https://to-do-six-beige-69.vercel.app/" target="_blank" rel="noopener">To-Do ↗</a>
+            <a href="https://vaishali-nile.github.io/calculator/" target="_blank" rel="noopener">Calculator ↗</a>
+            <a href="https://tic-tac-toe-nine-iota-98.vercel.app/" target="_blank" rel="noopener">Tic-Tac-Toe ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Experience ============ -->
+      <section class="section experience" id="experience" aria-labelledby="exp-title">
+        <div class="wrap">
+          <header class="section-head" data-reveal>
+            <p class="kicker">Experience</p>
+            <h2 class="section-title" id="exp-title">Where I've been building</h2>
+          </header>
+
+          <ol class="jobs">
+            <li class="job job--ink" data-reveal>
+              <div class="job__top">
+                <span class="job__when">Mar 2025 — Now</span>
+                <span class="job__where">Pune</span>
+              </div>
+              <h3 class="job__company">Meta For Data Technologies</h3>
+              <p class="job__role">Frontend Developer</p>
+              <p class="job__summary">
+                Web and mobile products across workflow automation, healthcare and enterprise tools — from React and
+                Next.js interfaces to a React Native app shipped to both stores.
+              </p>
+              <ul class="job__list">
+                <li><strong>Clara.ai</strong> — frontend for Agent Studio, Knowledge Base and Live Monitor</li>
+                <li><strong>Cetasika</strong> — React Native healthcare app, Play Store &amp; App Store releases</li>
+                <li><strong>Web</strong> — React.js / Next.js apps, SEO-focused sites, a no-code automation platform</li>
+                <li><strong>Integrations</strong> — REST APIs, third-party services and AI features</li>
+                <li><strong>QA automation</strong> — Playwright test automation and TapTest</li>
+              </ul>
+            </li>
+
+            <li class="job job--sun" data-reveal>
+              <div class="job__top">
+                <span class="job__when">Jun 2024 — Jan 2025</span>
+                <span class="job__where">Ch. Sambhajinagar</span>
+              </div>
+              <h3 class="job__company">Sublime Technologies</h3>
+              <p class="job__role">Frontend Developer Intern</p>
+              <p class="job__summary">
+                Responsive interfaces with React.js, HTML, CSS and JavaScript for ERP and business applications.
+              </p>
+              <ul class="job__list">
+                <li><strong>ERP</strong> — admin panels, dashboards and management modules</li>
+                <li><strong>Travel platform</strong> — dynamic UI components and booking workflows</li>
+                <li><strong>APIs</strong> — REST integration and dynamic data rendering</li>
+              </ul>
+            </li>
+          </ol>
+
+          <ul class="edu" data-reveal>
+            <li><span aria-hidden="true"></span> B.E. Computer Science · DIEMS · 2022–25</li>
+            <li><span aria-hidden="true"></span> Diploma, Information Technology · Govt. Polytechnic · 2019–22</li>
+            <li><span aria-hidden="true"></span> Red Hat Certified System Administrator (RHCSA)</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ About + Stack ============ -->
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="wrap about__grid">
+          <div class="about__photo" data-reveal>
+            <img src="./assets/portrait-560-B1z62pkC.webp" width="560" height="560" loading="lazy" decoding="async" alt="Portrait of Vaishali Nile." />
+            <span class="sticker sticker--a">Pune, IN</span>
+            <span class="sticker sticker--b">Web + Mobile</span>
+            <span class="sticker sticker--c">Ships to stores</span>
+          </div>
+
+          <div class="about__text" data-reveal>
+            <p class="kicker">About me</p>
+            <h2 class="section-title" id="about-title">Complex ideas, intuitive experiences</h2>
+            <p>
+              I'm a frontend and mobile engineer who enjoys turning complex ideas into intuitive digital experiences.
+              From responsive web apps to cross-platform mobile products and AI-assisted engineering tools, I like
+              working across the whole product lifecycle.
+            </p>
+            <p>
+              I care about thoughtful interfaces, maintainable architecture and performance — and about building
+              software that solves real problems.
+            </p>
+          </div>
+
+          <div class="stack" id="stack" data-reveal>
+            <h3 class="stack__title">My toolbox</h3>
+            <div class="tabs" role="group" aria-label="Filter tools by category" data-stack-tabs>
+              <button type="button" aria-pressed="true" data-filter="all">All</button>
+              <button type="button" aria-pressed="false" data-filter="fe">Frontend</button>
+              <button type="button" aria-pressed="false" data-filter="mo">Mobile</button>
+              <button type="button" aria-pressed="false" data-filter="be">Backend</button>
+              <button type="button" aria-pressed="false" data-filter="db">Data</button>
+              <button type="button" aria-pressed="false" data-filter="qa">Testing</button>
+              <button type="button" aria-pressed="false" data-filter="tl">Tools</button>
+            </div>
+            <ul class="tools" data-stack-list aria-live="polite">
+              <li data-cat="fe">React.js</li><li data-cat="fe">Next.js</li><li data-cat="fe">JavaScript</li><li data-cat="fe">TypeScript</li>
+              <li data-cat="fe">HTML</li><li data-cat="fe">CSS</li><li data-cat="fe">Tailwind CSS</li><li data-cat="fe">Material UI</li>
+              <li data-cat="mo">React Native</li><li data-cat="mo">Expo</li><li data-cat="mo">Expo Router</li><li data-cat="mo">EAS Build</li><li data-cat="mo">EAS Update</li>
+              <li data-cat="be">Node.js</li><li data-cat="be">Express.js</li><li data-cat="be">REST APIs</li><li data-cat="be">GraphQL</li>
+              <li data-cat="db">PostgreSQL</li><li data-cat="db">MongoDB</li><li data-cat="db">SQL</li><li data-cat="db">Prisma ORM</li>
+              <li data-cat="qa">Playwright</li><li data-cat="qa">Jest</li><li data-cat="qa">Vitest</li><li data-cat="qa">React Native Testing Library</li>
+              <li data-cat="tl">Git</li><li data-cat="tl">GitHub</li><li data-cat="tl">GitLab</li><li data-cat="tl">Docker</li>
+              <li data-cat="tl">Android Studio</li><li data-cat="tl">Xcode</li><li data-cat="tl">Postman</li><li data-cat="tl">Figma</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Contact ============ -->
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="wrap">
+          <p class="kicker" data-reveal>Contact</p>
+          <h2 class="contact__title" id="contact-title" data-reveal>Have an interesting problem to solve?</h2>
+          <p class="contact__sub" data-reveal>Let's connect.</p>
+
+          <div class="contact__mail" data-reveal>
+            <a class="contact__email" href="mailto:vaishalinile896@gmail.com">vaishalinile896@gmail.com</a>
+            <button class="btn btn--ink btn--sm" type="button" data-copy="vaishalinile896@gmail.com"><span data-copy-label>Copy email</span></button>
+            <span class="sr-only" role="status" aria-live="polite" data-copy-status></span>
+          </div>
+
+          <ul class="contact__links" data-reveal>
+            <li><a class="pill-link" href="https://www.linkedin.com/in/vaishali-nile/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+            <li><a class="pill-link" href="https://github.com/VAISHALI-NILE" target="_blank" rel="noopener">GitHub ↗</a></li>
+            <li><a class="pill-link" href="https://vaishali-nile.github.io/portfolio/">Portfolio ↗</a></li>
+            <li><a class="pill-link" href="resume/Vaishali-Nile-Resume.pdf" download>Resume ↓</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap site-footer__inner">
+        <p>© <span data-year>2026</span> Vaishali Nile · Pune, India <span data-local-time></span></p>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <!-- ============ Case studies (open as dialogs; full content stays in the page for search engines) ============ -->
+    <dialog class="case case--mint" id="dlg-cetasika" aria-labelledby="dlg-cetasika-t">
+      <div class="case__inner">
+        <button class="case__close" type="button" data-close aria-label="Close case study">✕</button>
+        <p class="card__cat">Mobile app · Meta For Data Technologies</p>
+        <h3 class="case__title" id="dlg-cetasika-t">Cetasika</h3>
+        <dl class="facts">
+          <div><dt>Platforms</dt><dd>iOS &amp; Android</dd></div>
+          <div><dt>Stack</dt><dd>React Native · Expo · TypeScript</dd></div>
+          <div><dt>Status</dt><dd>Released on Google Play &amp; the App Store</dd></div>
+        </dl>
+        <p class="case__summary">
+          A cross-platform healthcare application for iOS and Android. I develop and maintain the app from a single
+          React Native codebase and take releases through to the Google Play Store and the Apple App Store.
+        </p>
+        <h4>What I worked on</h4>
+        <ul class="ticks">
+          <li>Reusable, typed mobile UI components shared across features</li>
+          <li>Navigation, screen flows and application state</li>
+          <li>API integrations connecting the app to backend services</li>
+          <li>Native device capabilities through Expo modules</li>
+          <li>Performance work on lists, rendering and startup</li>
+          <li>Store builds and releases for both platforms</li>
+        </ul>
+        <p class="case__note">App screens aren't shown publicly — happy to walk through the work in an interview.</p>
+      </div>
+    </dialog>
+
+    <dialog class="case case--cobalt" id="dlg-taptest" aria-labelledby="dlg-taptest-t">
+      <div class="case__inner">
+        <button class="case__close" type="button" data-close aria-label="Close case study">✕</button>
+        <p class="card__cat">AI-assisted QA automation platform</p>
+        <h3 class="case__title" id="dlg-taptest-t">TapTest</h3>
+        <dl class="facts">
+          <div><dt>Frontend</dt><dd>React · TypeScript · Vite · Zustand</dd></div>
+          <div><dt>Backend</dt><dd>Node.js · Express · MongoDB · PostgreSQL</dd></div>
+          <div><dt>Testing</dt><dd>Playwright · Vitest · GitLab</dd></div>
+          <div><dt>Status</dt><dd>In active development</dd></div>
+        </dl>
+        <p class="case__summary">
+          A platform that streamlines the software testing lifecycle: it analyses a repository, generates tests, runs
+          them with Playwright, collects screenshot and video evidence, analyses failures and files bug reports into the
+          team's issue tracker.
+        </p>
+        <h4>What it covers</h4>
+        <ul class="ticks">
+          <li>Frontend dashboards for test runs, results and evidence</li>
+          <li>Test generation and Playwright execution pipeline</li>
+          <li>Bug reports with attached screenshots and video</li>
+          <li>Issue-tracker integration with Zoho Sprints</li>
+          <li>REST API integration between dashboard and services</li>
+          <li>Node.js / Express backend with MongoDB and PostgreSQL</li>
+        </ul>
+        <p class="case__note">Still being built — I'm happy to walk through which parts are shipped and which are in progress.</p>
+      </div>
+    </dialog>
+
+    <dialog class="case case--sun" id="dlg-pod" aria-labelledby="dlg-pod-t">
+      <div class="case__inner">
+        <button class="case__close" type="button" data-close aria-label="Close case study">✕</button>
+        <p class="card__cat">Collaborative learning web app · 2024 · small team</p>
+        <h3 class="case__title" id="dlg-pod-t">Learning Pod</h3>
+        <img class="case__img" src="./assets/learning-pod-1600-CZLRnt13.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Learning Pod dashboard showing a sidebar, a greeting, the user's study pods and an Explore Pods section." />
+        <dl class="facts">
+          <div><dt>Frontend</dt><dd>React · Material UI · Socket.IO</dd></div>
+          <div><dt>Backend</dt><dd>Node.js · Express · MongoDB · JWT</dd></div>
+          <div><dt>AI</dt><dd>Gemini API for resource categorisation</dd></div>
+        </dl>
+        <p class="case__summary">
+          A platform for students to find each other, discover study groups and collaborate inside “pods”. I worked
+          across the React frontend and the Express API.
+        </p>
+        <ul class="ticks">
+          <li>Create, discover and join pods with role-aware access</li>
+          <li>Real-time pod chat and notifications over Socket.IO</li>
+          <li>Tasks and submissions inside each pod</li>
+          <li>File uploads with text extraction, categorised by Gemini</li>
+        </ul>
+        <p class="case__links"><a class="btn btn--ink btn--sm" href="https://github.com/VAISHALI-NILE/Learning-pod-frontend" target="_blank" rel="noopener">View code ↗</a></p>
+      </div>
+    </dialog>
+
+    <dialog class="case case--coral" id="dlg-chargemate" aria-labelledby="dlg-cm-t">
+      <div class="case__inner">
+        <button class="case__close" type="button" data-close aria-label="Close case study">✕</button>
+        <p class="card__cat">Web application · 2024 · team of two</p>
+        <h3 class="case__title" id="dlg-cm-t">ChargeMate</h3>
+        <img class="case__img" src="./assets/chargemate-1600-BZdss_YQ.webp" width="1600" height="950" loading="lazy" decoding="async" alt="ChargeMate's How to Charge at Station page: ten numbered steps from activating the station to monitoring the session." />
+        <dl class="facts">
+          <div><dt>Frontend</dt><dd>React · React Router</dd></div>
+          <div><dt>Backend</dt><dd>Node.js · Express · MongoDB · Multer</dd></div>
+        </dl>
+        <p class="case__summary">
+          A web app that helps electric-vehicle owners find charging stations — and gives station owners a way to list
+          theirs.
+        </p>
+        <ul class="ticks">
+          <li>Location search for nearby charging stations with a map view</li>
+          <li>Business portal for hosts to add station details and photos</li>
+          <li>Separate customer and vendor profiles</li>
+          <li>A step-by-step guide to charging at a station</li>
+        </ul>
+        <p class="case__links">
+          <a class="btn btn--ink btn--sm" href="https://charge-mate-frontend.vercel.app/" target="_blank" rel="noopener">Live site ↗</a>
+          <a class="btn btn--ghost-ink btn--sm" href="https://github.com/VAISHALI-NILE/ChargeMate-Frontend" target="_blank" rel="noopener">Code ↗</a>
+        </p>
+      </div>
+    </dialog>
+
+    <dialog class="case case--lilac" id="dlg-jaadu" aria-labelledby="dlg-jaadu-t">
+      <div class="case__inner">
+        <button class="case__close" type="button" data-close aria-label="Close case study">✕</button>
+        <p class="card__cat">Android application · 2023</p>
+        <h3 class="case__title" id="dlg-jaadu-t">JAADU</h3>
+        <img class="case__img" src="./assets/jaadu-1600-DJ4clLYr.webp" width="1600" height="843" loading="lazy" decoding="async" alt="Two JAADU screens on phones: the voice assistant's listening screen and a space-themed welcome screen." />
+        <dl class="facts">
+          <div><dt>Stack</dt><dd>Java · Android SDK · Firebase</dd></div>
+          <div><dt>APIs</dt><dd>SpeechRecognizer · TextToSpeech · YouTube Data API</dd></div>
+        </dl>
+        <p class="case__summary">A voice assistant for Android that turns spoken commands into everyday actions on the device.</p>
+        <ul class="ticks">
+          <li>Speech recognition with spoken responses through text-to-speech</li>
+          <li>Opens apps, places calls, and sets alarms and timers by voice</li>
+          <li>Plays videos via the YouTube Data API and runs web searches</li>
+          <li>Google sign-in with Firebase Authentication</li>
+        </ul>
+        <p class="case__links"><a class="btn btn--ink btn--sm" href="https://github.com/VAISHALI-NILE/Jaadu" target="_blank" rel="noopener">View code ↗</a></p>
+      </div>
+    </dialog>
+
   </body>
 </html>
